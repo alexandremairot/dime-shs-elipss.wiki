@@ -1,0 +1,1 @@
+![curationProcedure](https://github.com/alexandremairot/dime_shs_elipss/blob/master/curationProcedure.jpg)

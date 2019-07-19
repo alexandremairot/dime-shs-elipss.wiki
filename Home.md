@@ -5,3 +5,4 @@ One step of this project was to currate and to join all the data set before to s
 In this wiki, it is possible to find :
 - the general principe of the curation of the dataset 
 
+https://github.com/alexandremairot/dime_shs_elipss/wiki/Map-of-the-curation-procedure![the general principe of the curation of the dataset ](https://github.com/alexandremairot/dime_shs_elipss/wiki/Map-of-the-curation-procedure)

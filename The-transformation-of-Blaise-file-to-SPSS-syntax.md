@@ -1,4 +1,4 @@
-<p>The transformation of Blaise file to SPSS syntax use the program <b>BLAISE CAMELEON/b>.</p><p>However, two languages need to be declared in the BLAISE files: <b>FRA</b> and <b>META_1</b>. The <i>FRA language</i> contain the literal question and the <i>META_1</i> the label of the variable.<br/>
+<p>The transformation of Blaise file to SPSS syntax use the program <b>BLAISE CAMELEON</b>.</p><p>However, two languages need to be declared in the BLAISE files: <b>FRA</b> and <b>META_1</b>. The <i>FRA language</i> contain the literal question and the <i>META_1</i> the label of the variable.<br/>
 <pre><code>LANGUAGES = <br/>
 fra "Question",<br/>
 meta_1 "Label"</code></pre></p>
@@ -18,4 +18,5 @@ ne (996) "" "Not surveyed" {specific missing value}<br/>
 <pre><code>SETTINGS<br/>
 SEPARATOR = '|'<br/>
 HEADERLINE = YES <br/>
-CHARACTERSET = ANSI </pre></code>
+CHARACTERSET = ANSI </pre></code></p>
+<p><a href="https://github.com/alexandremairot/dime_shs_elipss/wiki">Go back</a></p>

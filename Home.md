@@ -4,4 +4,7 @@ One step of this project was to curate and to join all the data set before to se
 
 Here, it is possible to find :
 - [The general principe of the curation](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-general-principe-of-the-curation)
-
+- The transformation of Blaise file to SPSS syntax
+- The calculation of the weights
+- The creation of the anonymized Id
+- The matching of differents datasets for creating the final file

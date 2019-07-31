@@ -1,1 +1,2 @@
 ![curationProcedure](https://github.com/alexandremairot/dime_shs_elipss/blob/master/curationProcedure.jpg)
+<p align="center"><a href="https://github.com/alexandremairot/dime_shs_elipss/wiki">Go back</a></p>

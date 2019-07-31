@@ -19,4 +19,4 @@ ne (996) "" "Not surveyed" {specific missing value}<br/>
 SEPARATOR = '|'<br/>
 HEADERLINE = YES <br/>
 CHARACTERSET = ANSI </pre></code></p>
-<p><a href="https://github.com/alexandremairot/dime_shs_elipss/wiki">Go back</a></p>
+<p align="center"><a href="https://github.com/alexandremairot/dime_shs_elipss/wiki">Go back</a></p>

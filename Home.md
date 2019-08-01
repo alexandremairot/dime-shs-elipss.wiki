@@ -7,4 +7,4 @@ Here, it is possible to find :
 - [The transformation of Blaise files to SPSS syntax](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-transformation-of-Blaise-files-to-SPSS-syntax)
 - [The calculation of the weights](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-calculation-of-the-weights)
 - [The creation of the anonymized ID](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-creation-of-the-anonymized-Id)
-- The matching of the datasets for creating the disseminated file
+- [The matching of the datasets for creating the disseminated file](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-matching-of-the-datasets-for-creating-the-disseminated-file)

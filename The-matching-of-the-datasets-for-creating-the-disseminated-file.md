@@ -8,7 +8,7 @@ The regular disseminated file is elabored from 5 datasets:
 The background variables are an annual survey where the respondants answered to some questions about their socio-demographics status (legal marital status, highest level of education, household...). The variables joined in the disseminated file are the immediately previous annual survey of the study. Sometimes, the respondants do not answer to the annual survey. In this case, all the variables have the status "no surveyed". But, to optimazed the quality, it was decided to impute some "critical" variables and use the values of the most recent answered of the intervieweds. Just the people who never answer to an annual survey have the status "no surveyed" for the "critical" background variables.
 
 The census variables are calculed with the annual survey too. In this survey, the respondants declare where they live. This information is linked with macro economic variables edited by the french national statistic office (INSEE). The variables joined are:
-* the nomenclature of territorial units for statistics of the city
+* the nomenclature of territorial units for statistics code of the city of the respondant
 * the category of the city of the respondant in the nomenclature of urban area defined in 2010
 * the kind of the urban area including the city of the respondant (nomenclature defined in 2014)
 * the kind of the urban unit including the city of the respondant (nomenclature defined in 2014)

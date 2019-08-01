@@ -1,0 +1,1 @@
+The ELIPSS project is based on a panel where all the participants have a unique ID. To disseminated a dataset, it was decided to delete this id to increase the anonymization of the respondants. 

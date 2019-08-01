@@ -1,0 +1,1 @@
+The calculation of the weights for each survey use the SAS macro CALMAR builded by INSEE. 

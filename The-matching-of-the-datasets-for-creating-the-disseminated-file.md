@@ -14,4 +14,4 @@ The census variables are calculed with the annual survey too. In this survey, th
 * the kind of the urban unit including the city of the respondant (nomenclature defined in 2014)
 
 To trace the differents sources of the data inside the disseminated file, a prefix is added on all the name of variables. And when the variables is a recoded variables, a suffix is added too. The prefix and the suffix use lowercase letters and the "name" of the variables, uppercase letters. To separe all the parts of the variable final name, we use "_" like separator.
-<p align="center">Go back</p>
+<p align="center"><a href="https://github.com/alexandremairot/dime_shs_elipss/wiki">Go back</a></p>

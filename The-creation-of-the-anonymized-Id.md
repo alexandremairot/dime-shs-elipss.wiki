@@ -4,3 +4,4 @@ EXECUTE.<br/>
 SORT CASES BY alea_id(A).<br/>
 COMPUTE UID_ANONYM=$CASENUM.<br/></code></pre>
 <p>In the particular case of a survey with multiple waves, the anonymized ID of a respondant is the same for all the waves. To calculate this ID for a new wave, we used the files of the anonymized ID of the previous waves and we calculate a ID just for the people who never answered to one wave.</p>
+<p align="center"><a href="https://github.com/alexandremairot/dime_shs_elipss/wiki">Go back</a></p>

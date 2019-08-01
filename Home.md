@@ -6,5 +6,5 @@ Here, it is possible to find :
 - [The general principe of the curation](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-general-principe-of-the-curation)
 - [The transformation of Blaise files to SPSS syntax](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-transformation-of-Blaise-files-to-SPSS-syntax)
 - [The calculation of the weights](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-calculation-of-the-weights)
-- The creation of the anonymized Id
+- [The creation of the anonymized ID](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-creation-of-the-anonymized-Id)
 - The matching of differents datasets for creating the final file

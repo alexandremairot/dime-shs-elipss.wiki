@@ -3,3 +3,4 @@
 EXECUTE.<br/>
 SORT CASES BY alea_id(A).<br/>
 COMPUTE UID_ANONYM=$CASENUM.<br/></code></pre>
+<p>In the particular case of a survey with multiple wave, the anonymized ID of a respondant is the same for all the waves. To calculate this anonymized ID, we used the files of the anonymized ID of the previous wave and we calculte the new ID for the people who did not answered to one of the all previous waves.</p>

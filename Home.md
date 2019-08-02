@@ -1,6 +1,6 @@
 This repository give all the programs built and used for the data managing of the [ELIPSS](https://www.elipss.fr/fr/) project.
 
-One step of this project was to curate and to join all the data sets before to send to the research teams and disseminate on the [Quetelet Progedo Diffusion Portal](http://quetelet.progedo.fr/). This repository give the principal programs and scripts used for the curation. Moreover, in the Wiki pages, it is possible to find all the process elaborated for curating  and for the joinning the data files.
+One step of this project was to curate and to join all the data sets before to send to the research teams and disseminate on the [Quetelet Progedo Diffusion Portal](http://quetelet.progedo.fr/). This repository give the principal programs and scripts used for the data management. Moreover, in the Wiki pages, it is possible to find all the process elaborated for curating  and for the joinning the data files.
 
 Here, it is possible to find :
 - [The general principe of the data management](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-general-principe-of-the-curation)

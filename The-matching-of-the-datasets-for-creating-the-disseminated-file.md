@@ -9,7 +9,7 @@ The background variables are an annual survey where the respondents answered to 
 
 The census variables are calculated with the annual survey too. In this survey, the respondents declare where they live. This information is linked with macro economic variables edited by the french national statistic office (INSEE). The variables joined are:
 * the code of city of the respondent in the nomenclature of territorial units for statistics level 1 (NUTS1)
-* the category of the city of the respondent in the nomenclature of urban area defined in 2010
+* the category of the city of the respondent in the nomenclature of urban area (defined in 2010)
 * the kind of the urban area including the city of the respondent (nomenclature defined in 2014)
 * the kind of the urban unit including the city of the respondent (nomenclature defined in 2014)
 

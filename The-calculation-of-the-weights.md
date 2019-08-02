@@ -1,4 +1,4 @@
-The calculation of the weights for each survey use the <a href="https://www.insee.fr/fr/information/2021902">SAS macro CALMAR</a> builded by INSEE. The general principle is to adjust a sample, by reweighting individuals using auxiliary informations available on a number of variables, called calibration variables. The adjustment consists in "setting" the margins of the table crossing all the variables.
+The calculation of the weights for each survey use the <a href="https://www.insee.fr/fr/information/2021902">SAS macro CALMAR</a> built by INSEE. The general principle is to adjust a sample, by reweighing individuals using auxiliary information available on a number of variables, called calibration variables. The adjustment consists in "setting" the margins of the table crossing all the variables.
 
 The calibration variables used for the calculation of weights are :
 * the nomenclature of territorial units for statistics (ZEAT)

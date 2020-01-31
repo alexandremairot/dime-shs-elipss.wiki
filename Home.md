@@ -8,4 +8,4 @@ Here, it is possible to find :
 - [The calculation of the weights](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-calculation-of-the-weights)
 - [The creation of the anonymized ID](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-creation-of-the-anonymized-Id)
 - [The matching of the data sets for creating the disseminated file](https://github.com/alexandremairot/dime_shs_elipss/wiki/The-matching-of-the-datasets-for-creating-the-disseminated-file)
-- [The documentation of the data sets] (https://github.com/alexandremairot/dime-shs-elipss/wiki/The-documentation-of-the-data-sets)
+- [The documentation of the data sets](https://github.com/alexandremairot/dime-shs-elipss/wiki/The-documentation-of-the-data-sets)
